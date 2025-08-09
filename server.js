@@ -30,15 +30,21 @@ import { fastify } from 'fastify';
 
 const server = fastify()
 
-server.get('/', () => {
+// ROTAS
+
+server.post('/videos', () => {
     return 'hello fastify'
 })
 
-server.get('/segunda-rota', () => {
+server.get('/videos', () => {
     return 'segunda rota'
 })
 
-server.get('/olga', () => {
+server.put('/videos/:id', () => {
+    return 'oi bb!'
+})
+
+server.delete('/videos/:id', () => {
     return 'oi bb!'
 })
 
