@@ -1,24 +1,47 @@
-import { createServer } from 'node:http';
+/// CRIANDO SERVIDOR DE FORMA NATIVA
 
-    const  server = createServer((request, response) => {
-        response.write('bem-vindo')
+// import { createServer } from 'node:http';
 
-        return response.end()
+//     const  server = createServer((request, response) => {
+//         response.write('bem-vindo')
+
+//         return response.end()
     
-});
+// });
 
-server.listen(3333);
+// server.listen(3333);
 
 // $ node --watch server.js
 
-
-// const server2 = createServer((req, res) => {
+// const server-2 = createServer((req, res) => {
 //   res.writeHead(200, { 'Content-Type': 'text/plain' });
-//   res.end('Olá, Mundo!\n');
+//   res.end('Olá, testando dois servidores ao mesmo tempo em portas distintas!\n');
 // });
 
 // const port = 3000;
-// server2.listen(port, () => {
+// server-2.listen(port, () => {
 //   console.log(`Servidor rodando em http://localhost:${port}`);
 // });
 
+
+/// CRIANDO SERVIDOR PELO FASTIFY
+
+import { fastify } from 'fastify';
+
+const server = fastify()
+
+server.get('/', () => {
+    return 'hello fastify'
+})
+
+server.get('/segunda-rota', () => {
+    return 'segunda rota'
+})
+
+server.get('/olga', () => {
+    return 'oi bb!'
+})
+
+server.listen({
+    port: 3333,
+});

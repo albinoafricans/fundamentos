@@ -12,3 +12,17 @@ Explicação:
     Se o campo "type" for definido como "commonjs" ou se ele não estiver presente no package.json, o Node.js tratará todos os arquivos .js como módulos CommonJS. Isso significa que você precisará usar a sintaxe require e module.exports para importar e exportar módulos. 
     rquivos. 
 
+## fastify vs express
+
+o Fastify é conhecido por seu desempenho superior e arquitetura otimizada, enquanto o Express se destaca pela sua simplicidade e amplo ecossistema.
+
+## [], {} e ()
+
+[]  Array       Armazenar uma lista ordenada de valores
+
+{}  Objeto      Armazenar pares chave-valor
+
+()  Parênteses  Agrupar expressões, invocar funções
+
+[Qual a diferença entre [] e {} em JavaScript (diferença entre array e objeto)](https://horadecodar.com.br/qual-a-diferenca-entre-e-em-javascript/)
+
