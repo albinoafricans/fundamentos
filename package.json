@@ -1,0 +1,15 @@
+{
+  "name": "fundamentos",
+  "version": "1.0.0",
+  "description": "No arquivo package.json, o campo \"type\" deve ser configurado como \"module\" para habilitar o suporte a ES Modules (ESM) e commonjs para utilizar o sistema de módulos tradicional do Node.js. Se o campo \"type\" não estiver presente ou estiver configurado como \"commonjs\", o Node.js interpretará os arquivos .js como módulos CommonJS.  Explicação:",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
