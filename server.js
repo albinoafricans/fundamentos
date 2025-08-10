@@ -39,21 +39,24 @@ const database = new DatabaseMemory()
 // ROTAS
 
 server.post('/videos', (req, res) => {
+    const { title, description, duration } = req.body
+    
     database.create({
-        title: 'fome de viver',
-        description: 'trilha do bauhaus com david bowie e catarine deneuve',
-        duration: 180,
+        title,
+        description,
+        duration,
     })
 
-    console.log(database.list())
-
     return res.status(201).send()
+    // return res.statusCode
 })
 
 
 
-server.get('/videos', () => {
-    return ''
+server.get('/videos', (req, res) => {
+    const videos = database.list()
+
+    return videos
 })
 
 server.put('/videos/:id', () => {

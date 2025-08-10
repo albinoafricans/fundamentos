@@ -1,1 +1,12 @@
 POST http://localhost:3333/videos
+Content-Type: application/json
+
+{
+    "title": "fome de viver",
+    "description": "trilha do bauhaus com david bowie e catarine deneuve",
+    "duration": 180
+}
+
+###
+
+GET http://localhost:3333/videos

@@ -208,3 +208,8 @@ Considerações:
     A validação de entrada é fundamental para evitar que erros de entrada afetem o funcionamento da aplicação.
 
 [Conceitos de API, métodos HTTP e rotas no Node.js com Fastify ](https://www.youtube.com/watch?v=hvFIq1e8FY0)
+
+
+## referência
+
+[text](https://www.youtube.com/watch?v=hHM-hr9q4mo&t=254s)
