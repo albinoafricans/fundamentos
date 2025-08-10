@@ -27,19 +27,33 @@
 /// CRIANDO SERVIDOR PELO FASTIFY
 
 import { fastify } from 'fastify';
-
-
+import { DatabaseMemory } from './database-memory.js';
 
 const server = fastify()
 
+// Banco de dados em MEMÓRIA
+
+const database = new DatabaseMemory()
+
+
 // ROTAS
 
-server.post('/videos', () => {
-    return 'hello fastify'
+server.post('/videos', (req, res) => {
+    database.create({
+        title: 'fome de viver',
+        description: 'trilha do bauhaus com david bowie e catarine deneuve',
+        duration: 180,
+    })
+
+    console.log(database.list())
+
+    return res.status(201).send()
 })
 
+
+
 server.get('/videos', () => {
-    return 'segunda rota'
+    return ''
 })
 
 server.put('/videos/:id', () => {
