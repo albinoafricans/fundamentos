@@ -13,7 +13,7 @@ GET http://localhost:3333/videos
 
 ###
 
-PUT http://localhost:3333/videos/9fb05a5e-3001-4c04-b0fc-6fd3e54652bc
+PUT http://localhost:3333/videos/6656b2c1-5491-4e04-965e-d7507673e0c3
 Content-Type: application/json
 
 {
@@ -21,3 +21,7 @@ Content-Type: application/json
     "description": "trilha do bauhaus com david bowie e catarine deneuve",
     "duration": 180
 }
+
+###
+
+DELETE http://localhost:3333/videos/6656b2c1-5491-4e04-965e-d7507673e0c3
