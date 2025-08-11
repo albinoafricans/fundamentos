@@ -10,3 +10,14 @@ Content-Type: application/json
 ###
 
 GET http://localhost:3333/videos
+
+###
+
+PUT http://localhost:3333/videos/9fb05a5e-3001-4c04-b0fc-6fd3e54652bc
+Content-Type: application/json
+
+{
+    "title": "fome de viver 2",
+    "description": "trilha do bauhaus com david bowie e catarine deneuve",
+    "duration": 180
+}
