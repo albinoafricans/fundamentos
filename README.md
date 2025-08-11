@@ -20,6 +20,8 @@ Explicação:
 
 o Fastify é conhecido por seu desempenho superior e arquitetura otimizada, enquanto o Express se destaca pela sua simplicidade e amplo ecossistema.
 
+[Express.js vs Fastify: Uma comparação aprofundada de frameworks](https://betterstack-com.translate.goog/community/guides/scaling-nodejs/fastify-express/?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc)
+
 ## [], {} e ()
 
 []  Array       Armazenar uma lista ordenada de valores
@@ -32,7 +34,7 @@ o Fastify é conhecido por seu desempenho superior e arquitetura otimizada, enqu
 
 
 ## estrutura de dados
-
+database_name
 Em JavaScript, Set e Map são estruturas de dados que oferecem maneiras distintas de armazenar e manipular dados. Um Set armazena valores únicos, enquanto um Map armazena pares chave-valor. Ambas as estruturas são coleções iteráveis, o que significa que você pode percorrer seus elementos usando loops como for...of ou forEach.
 
 ### Set
@@ -270,5 +272,44 @@ Exemplos:
 
 ## query parameters (Fastify)
 
+Para acessar parâmetros de consulta (query params) em uma rota GET no Fastify, utilize request.query. O Fastify automaticamente parseia a string de consulta e a disponibiliza em request.query como um objeto.
 
+Exemplo:
 
+const fastify = require('fastify')({
+  logger: true
+})
+
+fastify.get('/users', async (request, reply) => {
+  // Acessando o parâmetro 'name' da query string
+  const name = request.query.name;
+  // Acessando o parâmetro 'age' da query string
+  const age = request.query.age;
+
+  reply.send({ message: `Olá, ${name}! Sua idade é ${age}.` });
+});
+
+// Inicie o servidor
+const start = async () => {
+  try {
+    await fastify.listen({ port: 3000 })
+  } catch (err) {
+    fastify.log.error(err)
+    process.exit(1)
+  }
+}Neon é um banco de dados PostgreSQL serverless que visa facilitar o desenvolvimento de aplicações escaláveis e confiáveis. Ele oferece recursos como armazenamento ilimitado, escalabilidade para zero e ramificação de bancos de dados, otimizados para ambientes de desenvolvimento e produção. A Neon separa o armazenamento da computação, permitindo que os desenvolvedores criem bancos de dados quase instantaneamente e escalem de forma eficiente
+start()
+
+[Routes](https://fastify.dev/docs/latest/Reference/Routes/)
+
+## documentação automatica swagger (Fastify)
+
+[Gerando Documentação de API Automática com Fastify, @fastify/swagger e Zod](https://dev.to/lucianogmoraesjr/gerando-documentacao-de-api-automatica-com-fastify-fastifyswagger-e-zod-4l0)
+
+## utilizando Postgres (Neon)
+
+Neon é um banco de dados PostgreSQL serverless que visa facilitar o desenvolvimento de aplicações escaláveis e confiáveis. Ele oferece recursos como armazenamento ilimitado, escalabilidade para zero e ramificação de bancos de dados, otimizados para ambientes de desenvolvimento e produção. A Neon separa o armazenamento da computação, permitindo que os desenvolvedores criem bancos de dados quase instantaneamente e escalem de forma eficiente
+
+[neon](https://neon.com/)
+
+## utilizando Postgres (Docker)

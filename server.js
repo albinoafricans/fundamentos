@@ -35,12 +35,12 @@ server.listen({
     port: 3333,
 });
 
-// Banco de dados em MEMÓRIA
+// instanciamos Banco de dados em MEMÓRIA
 
 const database = new DatabaseMemory()
 
 
-// ROTAS
+// criação das ROTAS
 
 server.post('/videos', (req, res) => {
     const { title, description, duration } = req.body
