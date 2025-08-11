@@ -1,5 +1,9 @@
 # diário de bordo
 
+Aula de como criar do zero uma API Rest usando NodeJs persistindo em memória e o Postgres
+
+[Como sair do ZERO em Node.js em apenas UMA aula](https://www.youtube.com/watch?v=hHM-hr9q4mo&t=254s)
+
 ## configuração do package.json
 
 No arquivo package.json, o campo "type" deve ser configurado como "module" para habilitar o suporte a ES Modules (ESM) e commonjs para utilizar o sistema de módulos tradicional do Node.js. Se o campo "type" não estiver presente ou estiver configurado como "commonjs", o Node.js interpretará os arquivos .js como módulos CommonJS. 
@@ -210,6 +214,61 @@ Considerações:
 [Conceitos de API, métodos HTTP e rotas no Node.js com Fastify ](https://www.youtube.com/watch?v=hvFIq1e8FY0)
 
 
-## referência
+## spread operator
 
-[text](https://www.youtube.com/watch?v=hHM-hr9q4mo&t=254s)
+O operador spread em JavaScript, representado por três pontos (...), é usado para expandir elementos iteráveis (como arrays ou objetos) em locais onde múltiplos elementos são esperados. Ele permite copiar arrays, mesclar objetos, e passar elementos de um array como argumentos individuais para funções. 
+
+Exemplos:
+
+- cópia de Arrays
+
+   const arrayOriginal = [1, 2, 3];
+   const arrayCopia = [...arrayOriginal]; // Cria uma cópia de arrayOriginal
+   console.log(arrayCopia); // Output: [1, 2, 3]
+
+- mesclagem de Arrays
+
+   const array1 = [1, 2];
+   const array2 = [3, 4];
+   const arrayCombinado = [...array1, ...array2]; // Combina os dois arrays
+   console.log(arrayCombinado); // Output: [1, 2, 3, 4]
+
+- cópia e alteração de Objetos
+
+   const objetoOriginal = { a: 1, b: 2 };
+   const objetoCopia = {...objetoOriginal, c: 3 }; // Cria uma cópia e adiciona 'c'
+   console.log(objetoCopia); // Output: { a: 1, b: 2, c: 3 }
+
+- mescla de Objetos
+
+   const objeto1 = { a: 1, b: 2 };
+   const objeto2 = { b: 3, c: 4 };
+   const objetoMesclado = { ...objeto1, ...objeto2 }; // Mescla os dois objetos
+   console.log(objetoMesclado); // Output: { a: 1, b: 3, c: 4 } (b é sobrescrito)
+
+- passando argumentos para Funções
+
+   function soma(x, y, z) {
+     return x + y + z;
+   }
+   const numeros = [1, 2, 3];
+   const resultado = soma(...numeros); // Passa os elementos do array como argumentos
+   console.log(resultado); // Output: 6
+
+- usando com Set e Map
+
+   const meuSet = new Set([1, 2, 3]);
+   const arrayDoSet = [...meuSet]; // Cria um array com os elementos do Set
+   console.log(arrayDoSet); // Output: [1, 2, 3]
+
+   const meuMap = new Map([['a', 1], ['b', 2]]);
+   const arrayDoMap = [...meuMap]; // Cria um array com pares chave-valor do Map
+   console.log(arrayDoMap); // Output: [['a', 1], ['b', 2]]
+
+
+[JavaScript: Operadores Rest e Spread](https://www.devmedia.com.br/javascript-operadores-rest-e-spread/41200?gad_source=1&gad_campaignid=22326280955&gclid=Cj0KCQjwqebEBhD9ARIsAFZMbfx79QZoJ2wcwzRNmW5b0Ga4JNkVFwprWju2PkQnrMbRDEAtnGQPXewaAr5wEALw_wcB)
+
+## query parameters (Fastify)
+
+
+

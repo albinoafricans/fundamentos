@@ -56,7 +56,9 @@ server.post('/videos', (req, res) => {
 })
 
 server.get('/videos', (req, res) => {
-    const videos = database.list()
+    const search = req.query.search
+    
+    const videos = database.list(search)
 
     return videos
 })

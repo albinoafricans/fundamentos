@@ -9,7 +9,7 @@ Content-Type: application/json
 
 ###
 
-GET http://localhost:3333/videos
+GET http://localhost:3333/videos?search=node
 
 ###
 
@@ -18,7 +18,7 @@ Content-Type: application/json
 
 {
     "title": "fome de viver 2",
-    "description": "trilha do bauhaus com david bowie e catarine deneuve",
+    "description": "pois eh, fome de viver 2 nunca foi feito.",
     "duration": 180
 }
 
